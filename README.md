@@ -21,6 +21,26 @@ O Hopper OS é uma plataforma web **multiempresa (multi-tenant)**: um único sis
 - auditoria e lixeira de 30 dias;
 - aparência configurável, com prévia antes de publicar.
 
+## Telas
+
+> Todas as imagens usam as **empresas de demonstração** do próprio sistema, com **dados fictícios**. Nenhum cliente real aparece.
+
+| Portal público com simulador (energia solar) | Agendamento online (barbearia) |
+|---|---|
+| ![Portal solar](imagens/01-portal-solar.png) | ![Agendamento público](imagens/02-agendamento-publico.png) |
+
+| Painel do dia | Agenda por profissional |
+|---|---|
+| ![Painel](imagens/04-painel-inicio.png) | ![Agenda](imagens/05-agenda.png) |
+
+| CRM em kanban | Ordens de serviço com SLA |
+|---|---|
+| ![CRM](imagens/06-crm-solar.png) | ![Ordens de serviço](imagens/07-ordens-de-servico.png) |
+
+| Monitoramento de usinas | No celular |
+|---|---|
+| ![Usinas](imagens/08-usinas.png) | <img src="imagens/03-agendamento-celular.png" alt="Agendamento no celular" width="260"> |
+
 ## Arquitetura
 
 ```
